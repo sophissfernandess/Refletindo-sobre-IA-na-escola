@@ -1,1 +1,1 @@
-# Refletindo-sobre-IA-na-escola
+# refletindo-sobre-inteligencia-artificial-na-escola
